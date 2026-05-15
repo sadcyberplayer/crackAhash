@@ -1,4 +1,4 @@
-# 🔐 crackAhash — Hash Identification, Cracking & Time Estimator
+# 🔐 crackAhash
 
 A beginner-friendly bash tool for identifying hashes, cracking them with wordlists, and estimating how long brute force would take on your machine. Built for cybersecurity students, ethical hackers, and bug bounty hunters.
 
