@@ -27,7 +27,7 @@ Install dependencies:
 
 ```bash
 # install hashid
-pip install hashid
+sudo apt install hashid
 
 # install hashcat
 sudo apt install hashcat -y
