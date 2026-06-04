@@ -2,7 +2,6 @@
 
 A beginner-friendly bash tool for identifying hashes, cracking them with wordlists, and estimating how long brute force would take on your machine. Built for cybersecurity students, ethical hackers, and bug bounty hunters.
 
----
 
 ## 🛠️ Features
 
@@ -14,7 +13,6 @@ A beginner-friendly bash tool for identifying hashes, cracking them with wordlis
 - **Full Auto (Wordlist)** — identifies the hash then cracks it with a wordlist in one run.
 - **Full Auto (No Wordlist)** — identifies the hash, estimates cracking time, then brute forces it in one run.
 
----
 
 ## 📋 Requirements
 
@@ -33,7 +31,6 @@ sudo apt install hashid
 sudo apt install hashcat -y
 ```
 
----
 
 ## 🚀 How to Run
 
@@ -45,7 +42,6 @@ chmod +x crackAhash.sh
 ./crackAhash.sh
 ```
 
----
 
 ## 📁 Project Structure
 
@@ -56,7 +52,6 @@ crackAhash/
 └── README.md         ← this file
 ```
 
----
 
 ## 📖 How It Works
 
@@ -104,19 +99,16 @@ Estimated time   = 218,340,105,584,896 / 134,200,000 = ~1,627,720 seconds = ~18 
 
 This tool is for **educational purposes only**. Only use it on hashes you own or have permission to test. Unauthorized hash cracking is illegal.
 
----
 
 ## 👤 Author
 
 Made by sadcyberplayer with the help of ClaudeAI.
 
----
 
 ## 📄 License
 
 MIT License — free to use and modify for educational purposes.
 
----
 
 ## ⭐ Support
 
